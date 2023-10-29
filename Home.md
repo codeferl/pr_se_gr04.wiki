@@ -6,7 +6,11 @@ Spring Boot in IntelliJ
 https://start.spring.io/
 
 ## Frontend
-Angular in VS Code
+Angular in IntelliJ (Optional: VS Code)
+
+## Database
+* [Google Firebase](https://firebase.google.com/pricing)
+* 
 
 # Tutorials 
 * [Start web project with Springboot, Angular 2, Eclipse or Intellij](https://www.youtube.com/watch?v=lBnS8tJDfPs)
