@@ -12,7 +12,7 @@ Angular in IntelliJ (Optional: VS Code)
 * [Google Firebase](https://firebase.google.com/pricing)
 * 
 
-# Architexture Descision Records (ADRs)
+# Architecture Decision Records (ADRs)
 
 
 # Tutorials 
