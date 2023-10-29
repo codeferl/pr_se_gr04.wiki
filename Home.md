@@ -12,5 +12,8 @@ Angular in IntelliJ (Optional: VS Code)
 * [Google Firebase](https://firebase.google.com/pricing)
 * 
 
+# Architexture Descision Records (ADRs)
+
+
 # Tutorials 
 * [Start web project with Springboot, Angular 2, Eclipse or Intellij](https://www.youtube.com/watch?v=lBnS8tJDfPs)
