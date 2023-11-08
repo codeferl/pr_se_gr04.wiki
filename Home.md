@@ -1,5 +1,11 @@
 Welcome to the pr_se_gr04 wiki!
 
+# Zuständigkeiten
+- PROJEKTMANAGEMENT: Ernst Grabner
+- DOKUMENTATION: Amin Smajtic
+- QUALITÄTSSICHERUNG: Felix Schilcher
+
+
 # Technologien
 ## Backend
 Spring Boot in IntelliJ
